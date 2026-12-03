@@ -1,4 +1,4 @@
-#  Servi-Go (Huila • Yaguará & Pueblos)
+#  Servi-Go (Huila • Yaguará y Pueblos)
 
 > Vitrina comercial, directorio georreferenciado, catálogo de productos y sistema de cotizaciones/chat en tiempo real para comercios y prestadores de servicios en Yaguará, Huila.
 
