@@ -1,27 +1,27 @@
-# 🚀 Servi-Go (Huila • Yaguará & Pueblos)
+#  Servi-Go (Huila • Yaguará & Pueblos)
 
 > Vitrina comercial, directorio georreferenciado, catálogo de productos y sistema de cotizaciones/chat en tiempo real para comercios y prestadores de servicios en Yaguará, Huila.
 
 ---
 
-## 🌟 Características Principales
+##  Características Principales
 
-- **🎨 Interfaz Servi-Go Dark Mode:** Diseño oscuro elegante (`#111315`, `#1c1f24`, `#ff5c00`, `#00b37e`) 100% responsivo con Bootstrap 5 y CSS personalizado.
-- **🔍 Buscador en Tiempo Real (AJAX):** Búsqueda instantánea de productos y comercios por texto, categorías y filtro de *Solo Verificados*.
-- **🗺️ Mapa Interactivo (Leaflet / OpenStreetMap):** Exploración visual de negocios georreferenciados por barrios (Centro, Malecón Betania, Las Ferias, Barrio Upar, El Triunfo).
-- **💬 Chat Nativo con Protección Servi-Go:** Mensajería bidireccional entre clientes y proveedores.
-- **🤝 Cierre de Tratos (Deals) & Cotizaciones:** Propuestas formales de servicio dentro del chat con cálculo automático de comisión de plataforma (5%).
-- **📊 Dashboard del Proveedor con Métricas GMV:**
+- ** Interfaz Servi-Go Dark Mode:** Diseño oscuro elegante (`#111315`, `#1c1f24`, `#ff5c00`, `#00b37e`) 100% responsivo con Bootstrap 5 y CSS personalizado.
+- ** Buscador en Tiempo Real (AJAX):** Búsqueda instantánea de productos y comercios por texto, categorías y filtro de *Solo Verificados*.
+- ** Mapa Interactivo (Leaflet / OpenStreetMap):** Exploración visual de negocios georreferenciados por barrios (Centro, Malecón Betania, Las Ferias, Barrio Upar, El Triunfo).
+- ** Chat Nativo con Protección Servi-Go:** Mensajería bidireccional entre clientes y proveedores.
+- ** Cierre de Tratos (Deals) & Cotizaciones:** Propuestas formales de servicio dentro del chat con cálculo automático de comisión de plataforma (5%).
+- ** Dashboard del Proveedor con Métricas GMV:**
   - Control de Tratos Cerrados y Ventas Totales (GMV).
   - Comisiones deducidas.
   - Tasa de Respuesta y tiempo promedio (~4 min).
   - Generador de Códigos QR para mostradores físicos.
   - Gestor CRUD de Catálogo / Menú.
-- **🛡️ Panel de Moderación y Auditoría Admin:** Aprobación y rechazo de solicitudes de registro de comercios y asignación del sello de verificación verde.
+- ** Panel de Moderación y Auditoría Admin:** Aprobación y rechazo de solicitudes de registro de comercios y asignación del sello de verificación verde.
 
 ---
 
-## 🛠️ Stack Tecnológico
+## Stack Tecnológico
 
 - **Backend:** PHP 8+ (Arquitectura MVC sin dependencias pesadas, PDO seguro con prepared statements).
 - **Base de Datos:** MySQL / MariaDB (InnoDB con claves foráneas e integridad referencial).
@@ -30,7 +30,7 @@
 
 ---
 
-## 📂 Estructura del Proyecto
+## Estructura del Proyecto
 
 ```plaintext
 directorio_digital_Yaguara/
@@ -71,7 +71,7 @@ directorio_digital_Yaguara/
 
 ---
 
-## 🔑 Credenciales de Acceso por Defecto
+##  Credenciales de Acceso por Defecto
 
 - **Administrador:**
   - **Correo:** `admin@directorio.com`
@@ -80,7 +80,7 @@ directorio_digital_Yaguara/
 
 ---
 
-## 🚀 Instalación y Puesta en Marcha
+##  Instalación y Puesta en Marcha
 
 1. Clonar el repositorio en la carpeta `www` o `htdocs` de tu servidor local (ej. `C:/laragon/www/directorio_digital_Yaguara`).
 2. Importar o ejecutar los scripts de migración de base de datos:
@@ -94,6 +94,6 @@ directorio_digital_Yaguara/
 
 ---
 
-## 📄 Licencia
+##  Licencia
 
 Desarrollado para la comunidad de Yaguará, Huila • Servi-Go © 2026. Todos los derechos reservados.
